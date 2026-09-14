@@ -1,6 +1,6 @@
 # Hi there 👋
 
-I'm Skúli. I collaborate with talented people to create awesome digital products and services. Working for [Gangverk](https://www.gangverk.is). Have been working in the Health Tech industry for almost two years (!) as a Delivery Lead.
+I'm Skúli. I collaborate with talented people to create awesome digital products and services. Working for [Gangverk](https://www.gangverk.is) for the past 5 years, across varying domains (auctions, finance, health tech, marketplaces, and travel).
 
 - 😄 Pronouns: he/him/his.
 - 📫 How to reach me

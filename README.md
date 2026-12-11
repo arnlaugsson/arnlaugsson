@@ -1,6 +1,8 @@
 # Hi there 👋
 
-I'm Skúli. I collaborate with talented people to create awesome digital products and services. Working for [Gangverk](https://www.gangverk.is) for the past 5 years, across varying domains (auctions, finance, health tech, marketplaces, and travel).
+[![My GitHub Unwrapped](https://gh-unwrapped.com/u/arnlaugsson/badge)](https://gh-unwrapped.com/u/arnlaugsson)
+
+I'm Skúli. I collaborate with talented people to create awesome digital products and services. Working for [Gangverk](https://www.gangverk.is) for the past 5 years, across varying domains (auctions, finance, health tech, marketplaces, travel, and currently sports financing).
 
 - 😄 Pronouns: he/him/his.
 - 📫 How to reach me
